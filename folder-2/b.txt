@@ -1,1 +1,3 @@
 b.txt from folder2
+in foler2 b.txt modified
+
